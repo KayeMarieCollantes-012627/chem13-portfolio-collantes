@@ -1,0 +1,24 @@
+Ai Use Disclosure 
+
+AI Tool Used: ChatGPT
+
+Purpose of Use:
+
+1. Explaining the objectives and requirements of the activities.
+2. Explaining statistical concepts, such as predicted R², ANOVA, and residual diagnostics.
+3. Improving the wording, clarity, and layout of the portfolio sheets.
+
+Other Tool Used: DOE Workbench 
+
+Purpose of Use:
+
+1. Creating experimental designs and organizing factors, levels, and runs.
+2. Entering response data and calculating factor effects and regression coefficients.
+3. Generating ANOVA tables, evaluating model fit, and producing diagnostic plots.
+4. Applying data transformations and generating model equations, predictions, and interaction graphs.
+
+Reference for DOE Workbench Tool: 
+Barajas, J. R. B. (2026). DOE Workbench (Version 1.1) [Offline HTML application]. Course software for CHEM 13 — Organic Chemistry (Lecture), Bicol University.
+
+
+AI was used as a supplementary learning and writing tool. All calculations, statistical results, and final interpretations were reviewed and verified by the student.
